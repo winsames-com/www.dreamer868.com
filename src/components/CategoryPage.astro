@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageBanner from './PageBanner.astro';
 import ArticleCard from './ArticleCard.astro';
+import { serviceCatalog } from '../data/navigation';
 
 interface Article {
   data: {
@@ -25,9 +26,16 @@ interface Props {
   intro?: string;
   bannerImage?: string;
   articles: Article[];
+  /** 列表頁導向服務頁的內鏈（serviceCatalog 的 slug，依序顯示） */
+  services?: string[];
+  /** 服務內鏈區塊的開場句 */
+  servicesLead?: string;
 }
 
-const { title, description, intro, bannerImage, articles } = Astro.props;
+const { title, description, intro, bannerImage, articles, services = [], servicesLead } = Astro.props;
+const serviceLinks = services
+  .map((slug) => serviceCatalog.find((s) => s.slug === slug))
+  .filter((s): s is (typeof serviceCatalog)[number] => Boolean(s));
 const sorted = [...articles].sort((a, b) => a.data.order - b.data.order);
 
 // Service JSON-LD：把每個分類頁標成尊茂提供的服務（provider 指向全站 Organization 實體）
@@ -65,6 +73,21 @@ const itemListLd = {
   <section class="category-content">
     {intro && <p class="category-intro">{intro}</p>}
     {description && <p class="category-desc">{description}</p>}
+
+    {serviceLinks.length > 0 && (
+      <nav class="related-services" aria-label="相關服務">
+        <p class="related-services-lead">{servicesLead ?? '看完案例想對照自己的情況，可以先從這幾項服務了解我們怎麼協助：'}</p>
+        <ul>
+          {serviceLinks.map((s) => (
+            <li>
+              <a href={`/services/${s.slug}/`}>{s.label}</a>
+              <span>{s.desc}</span>
+            </li>
+          ))}
+        </ul>
+        <a class="related-services-all" href="/services/">看全部服務項目 →</a>
+      </nav>
+    )}
 
     <div class="articles-grid">
       {sorted.map((article) => (
@@ -104,6 +127,43 @@ const itemListLd = {
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .related-services {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    padding: 24px 28px;
+    border: 1px solid var(--color-line);
+    background: var(--color-bg-light);
+  }
+
+  .related-services-lead {
+    font-size: var(--text-base);
+    color: var(--color-text);
+    margin: 0 0 12px;
+  }
+
+  .related-services ul {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+  }
+
+  .related-services li {
+    font-size: var(--text-base);
+    line-height: 1.8;
+    color: var(--color-ink-soft);
+  }
+
+  .related-services li a {
+    color: var(--color-primary);
+    font-weight: 600;
+    margin-right: 8px;
+  }
+
+  .related-services-all {
+    font-size: var(--text-base);
+    color: var(--color-primary);
   }
 
   .articles-grid {

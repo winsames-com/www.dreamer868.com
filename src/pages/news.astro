@@ -9,5 +9,7 @@ const sorted = articles.sort((a, b) => b.data.date.getTime() - a.data.date.getTi
 <CategoryPage
   title="最新消息"
   description="尊茂財務規劃的最新資訊與文章。"
+  services={['financial-planning', 'tax-planning', 'wealth-inheritance', 'trust-planning']}
+  servicesLead="讀到跟自己有關的消息或案例，想知道怎麼套到自家狀況，可以從這幾項服務開始："
   articles={sorted}
 />
