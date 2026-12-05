@@ -1,5 +1,5 @@
 ---
-title: "委託人是什麼？信託的委託人、受託人、受益人三方角色一次看懂"
+title: 信託的三方角色（委託人、受託人、受益人）
 description: "詳細說明信託委託人、受託人、受益人三方的職責與關係，包括受託人的忠實義務、善良管理等法律義務，以及自益信託與他益信託的差異，並介紹信託監察人等輔助角色。"
 faq:
   - q: "信託的受託人通常是誰？有什麼義務？"
@@ -30,7 +30,7 @@ order: 3
 slug: "trust-planning-03"
 ---
 
-# 委託人是什麼？信託的委託人、受託人、受益人三方角色一次看懂
+# 信託的三方角色（委託人、受託人、受益人）
 
 ![信託的三方角色](https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [fauxels](https://www.pexels.com/@fauxels) on [Pexels](https://www.pexels.com)*
