@@ -1,5 +1,5 @@
 ---
-title: 如何開始海外資產配置？
+title: "海外資產配置怎麼開始？五個步驟與常見錯誤"
 description: "首次規劃海外資產配置，從釐清目標到盤點現有資產，再到選擇管道與分批執行，提供五步驟流程。附各風險屬性的海外比例參考，以及常見的執行錯誤提醒。"
 faq:
   - q: "第一次想做海外資產配置，要從哪裡下手？"
@@ -30,7 +30,7 @@ order: 5
 slug: "overseas-funds-05"
 ---
 
-# 如何開始海外資產配置？
+# 海外資產配置怎麼開始？五個步驟與常見錯誤
 
 ![開始海外資產配置](https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [fauxels](https://www.pexels.com/@fauxels) on [Pexels](https://www.pexels.com)*

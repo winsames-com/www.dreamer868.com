@@ -1,6 +1,6 @@
 ---
-title: 常見問題 Q&A
-description: "匯整海外開戶最常見疑問：台灣人的開戶資格、最低存款門檻、是否需親自前往、開戶失敗風險，並說明海外所得申報義務、金融帳戶資訊自動交換制度，以及帳戶維護費與匯款手續費的計費方式。"
+title: "海外帳戶怎麼開？在台灣開海外帳戶的資格、流程、費用與報稅 Q&A"
+description: "在台灣想開海外帳戶（境外帳戶），個人不需要當地居留權，但多數銀行要本人完成 KYC、說明資金來源。整理開戶資格、最低存款、要不要親自出國、開戶被拒原因，以及海外所得申報、CRS 資訊交換和帳戶管理費。"
 faq:
   - q: "台灣人去新加坡或香港開銀行帳戶，需要有當地居留權嗎？"
     a: "不需要。大多數銀行接受非居民開戶，但非居民的審核通常比當地居民嚴格，可選擇的帳戶類型也可能較少，需要準備完整文件並說明合理的開戶目的。"
@@ -32,7 +32,7 @@ order: 5
 slug: "overseas-banking-05"
 ---
 
-# 海外開戶常見問題 Q&A
+# 海外帳戶怎麼開？在台灣開海外帳戶的資格、流程、費用與報稅 Q&A
 
 ![海外開戶常見問題解答](https://images.pexels.com/photos/7821671/pexels-photo-7821671.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [RDNE Stock project](https://www.pexels.com/@rdne) on [Pexels](https://www.pexels.com)*

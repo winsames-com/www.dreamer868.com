@@ -1,5 +1,5 @@
 ---
-title: 過戶流程與所需文件
+title: "土地過戶流程：買賣、贈與、繼承的步驟與所需文件"
 description: "不動產過戶需跑稅捐處、國稅局與地政事務所，流程因買賣、贈與或繼承方式不同。整理三種方式的完整辦理步驟、所需文件清單，以及地政士代辦的範圍，幫助首次過戶的人掌握完整流程。"
 faq:
   - q: "不動產過戶大概要多久才能完成？"
@@ -32,7 +32,7 @@ order: 3
 slug: "land-administration-03"
 ---
 
-# 過戶流程與所需文件
+# 土地過戶流程：買賣、贈與、繼承的步驟與所需文件
 
 ![過戶流程文件](https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [Sora Shimazaki](https://www.pexels.com/@sora-shimazaki) on [Pexels](https://www.pexels.com)*

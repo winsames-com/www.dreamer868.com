@@ -1,6 +1,6 @@
 ---
-title: 父母雙亡的12歲男孩，姑姑聲請當監護人法院怎麼看
-description: "父母相繼過世的男孩由姑姑聲請改定監護人，法院審酌高齡祖母外祖母無力照顧後准許，凸顯及早以遺囑指定監護人與財產安排的重要性。"
+title: "12歲孩子父母雙亡，法定監護人順序怎麼排？姑姑聲請當監護人的判決"
+description: "父母雙亡又沒用遺囑指定監護人時，民法第1094條的順序是：同居的祖父母、同居的兄姊、不同居的祖父母。這個案例的祖母與外祖母年邁無法照顧，法院依孩子最佳利益改由姑姑擔任監護人，也提醒有未成年子女的家庭及早安排。"
 date: 2026-09-05
 author: Writer
 status: published
@@ -35,7 +35,7 @@ order: 78
 slug: "family-story-114"
 ---
 
-# 父母雙亡的12歲男孩，姑姑聲請當監護人法院怎麼看
+# 12歲孩子父母雙亡，法定監護人順序怎麼排？姑姑聲請當監護人的判決
 
 ![幸福家庭的財務規劃](https://images.pexels.com/photos/4783976/pexels-photo-4783976.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [Ivan S](https://www.pexels.com/@ivan-s) on [Pexels](https://www.pexels.com)*

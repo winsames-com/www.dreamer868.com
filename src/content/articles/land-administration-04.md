@@ -1,6 +1,6 @@
 ---
-title: 土地測量是什麼？什麼時候需要？
-description: "土地測量用於確認地界位置與實際面積，在買賣土地、土地分割、鄰地爭議或申請建照時都可能用到。介紹複丈、鑑界、分割測量的申請流程、需通知鄰地到場的規定，以及常見費用與完成時間的參考。"
+title: "土地測量怎麼申請？鑑界、複丈、分割測量的時機與流程"
+description: "土地測量要向地政事務所申請，常見三種：鑑界確認界址、複丈處理面積與位置、分割測量把一筆地分成幾筆。買賣前、跟鄰居對界線有爭議、申請建照時最常用到；整理申請流程、鄰地要不要到場，以及費用與完成時間怎麼抓。"
 faq:
   - q: "跟鄰居有地界糾紛，要怎麼確認界線？"
     a: "可以向地政事務所申請鑑界測量，地政事務所會通知鄰地所有權人到場；即使鄰居不配合到場，測量仍可進行，測量結果具有公信力。"
@@ -30,7 +30,7 @@ order: 4
 slug: "land-administration-04"
 ---
 
-# 土地測量是什麼？什麼時候需要？
+# 土地測量怎麼申請？鑑界、複丈、分割測量的時機與流程
 
 ![土地測量](https://images.pexels.com/photos/6802042/pexels-photo-6802042.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200)
 *Photo by [Karolina Kaboompics](https://www.pexels.com/@karolina-grabowska) on [Pexels](https://www.pexels.com)*
