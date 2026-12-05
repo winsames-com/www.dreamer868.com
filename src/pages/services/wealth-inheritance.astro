@@ -5,7 +5,7 @@ import PageBanner from '../../components/PageBanner.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 
 const title = '財富傳承規劃';
-const description = '財富傳承規劃（也有人說傳承財務籌劃）是把資產怎麼交給下一代先排好：誰拿、什麼時候拿、用遺囑、信託還是保險拿，並先試算遺產稅與贈與稅。尊茂結合律師、會計師、地政士一起處理，第一次諮詢不收費。';
+const description = '財富傳承規劃運用信託、保險等工具，確保跨代資產安全交棒。';
 
 const articles = (await getCollection('articles')).filter(
   (a) => a.data.subcategory === 'wealth-inheritance'
@@ -46,22 +46,6 @@ const itemListLd = {
     <p class="category-desc">{description}</p>
 
     <div class="topic-block">
-      <h2>財富傳承規劃在規劃什麼</h2>
-      <p>
-        錢怎麼賺是一回事，怎麼交出去是另一回事。傳承規劃要回答幾個很實際的問題：哪些資產給誰、孩子還小的話錢由誰管、什麼時候給、要不要分期給，還有遺產稅、贈與稅大概多少，現金夠不夠繳。沒先排好，常見的狀況是家人為了分配吵起來，或是不動產繼承了卻拿不出錢繳稅。
-      </p>
-      <p>
-        工具就那幾樣：遺囑決定誰拿什麼，<a href="/articles/wealth-inheritance-03/">信託</a>處理分期與管理，<a href="/articles/wealth-inheritance-04/">保險</a>準備繳稅和生活用的現金，生前贈與則要搭配稅務試算。多數家庭會組合著用。
-      </p>
-
-      <h2>傳承財務籌劃怎麼進行</h2>
-      <p>
-        第一次是初步諮詢，聊家庭結構、資產大方向和你擔心的事，這個階段不收費。決定要做之後，整理資產與負債、試算遺產稅和贈與稅，再依需要找律師、會計師、保險顧問、地政士一起會診，提出方案，執行後定期回頭檢視。每一步在做什麼，寫在<a href="/articles/wealth-inheritance-06/">傳承規劃服務流程</a>。
-      </p>
-      <p>
-        稅的部分可以先看<a href="/services/tax-planning/">稅務規劃</a>；有一部分資產想放在海外的，<a href="/articles/overseas-banking-02/">新加坡開戶</a>的條件和流程也整理好了。
-      </p>
-
       <h2>家族辦公室門檻怎麼看</h2>
       <p>
         國際間的家族辦公室大多鎖定資產規模龐大的家族，但實務上沒有一套放諸四海皆準的門檻數字。香港與新加坡等鄰近市場的機構各自訂出不同的資產基準，落差可以到數倍，這跟服務範疇、人力配置與管理複雜度本來就不一樣有關。
