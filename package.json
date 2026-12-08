@@ -18,9 +18,15 @@
     "insights:probe": "node pipeline/insights/probe.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.18",
-    "@astrojs/sitemap": "^3.7.2",
-    "astro": "^6.1.2",
-    "google-auth-library": "^10.7.0"
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "google-auth-library": "^11.4.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "esbuild": ">=0.28.1"
+    }
   }
 }

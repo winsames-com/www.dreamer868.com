@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { unified } from '@astrojs/markdown-remark';
 import { readdirSync, readFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 
@@ -63,7 +64,11 @@ function rehypeDemoteH1() {
 export default defineConfig({
   site: 'https://www.dreamer868.com',
   output: 'static',
+  // Astro 7 預設改成 'jsx'（相鄰行內元素之間的空白會被吃掉），維持舊行為避免正文文字變動
+  compressHTML: true,
   markdown: {
+    // Astro 7 預設 Markdown 處理器改為 Sätteri；rehypePlugins 需要 unified 處理器才會生效
+    processor: unified(),
     rehypePlugins: [rehypeDemoteH1],
   },
   build: {
