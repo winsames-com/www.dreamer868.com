@@ -80,7 +80,7 @@ slug: "wealth-inheritance-01"
 - 價值觀的明確表達
 - 故事的分享與記錄
 
-不需要很正式，但需要刻意去做。
+不需要很正式，但需要刻意去做。想把家庭會議固定下來、把家規寫成文字，可以參考[家族憲章是什麼、為什麼重要](/articles/family-governance-04/)。
 
 ---
 
@@ -130,7 +130,7 @@ slug: "wealth-inheritance-01"
 ![傳承需要全面規劃](https://images.pexels.com/photos/8293778/pexels-photo-8293778.jpeg?auto=compress&cs=tinysrgb&h=650&w=940)
 *Photo by [RDNE Stock project](https://www.pexels.com/@rdne) on [Pexels](https://www.pexels.com)*
 
-遺囑、信託、保險⋯⋯這些是工具，但不是全部。
+遺囑、[信託](/articles/wealth-inheritance-03/)、[保險](/articles/wealth-inheritance-04/)⋯⋯這些是工具，但不是全部。
 
 完整的傳承規劃應該包含：
 
@@ -143,7 +143,7 @@ slug: "wealth-inheritance-01"
 
 **只處理前兩項，是「資產移轉」。四項都處理，才是「傳承」。**
 
-尊茂的傳承服務，涵蓋這四個層面。因為我們相信，傳承的不只是財富，更是精神文化與愛。
+尊茂的[財富傳承服務](/services/wealth-inheritance/)，涵蓋這四個層面。因為我們相信，傳承的不只是財富，更是精神文化與愛。
 
 ---
 
