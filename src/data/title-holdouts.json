@@ -1,0 +1,14 @@
+{
+  "_readme": "標題改版的暫緩名單（2026-12-20 用戶裁示改標題）。這些頁在實驗中當處理頁或對照頁，改版期間維持舊標題；建置日（台北）晚於 until 就自動換新標題。名單只增不改日期以外的欄位；判定延後時改 until。查占用：seo-ops `node bin/impact.mjs --site dreamer868.com --check`。",
+  "holdouts": [
+    { "path": "/services/", "until": "2026-12-22", "why": "exp-opp-handoff-kw-wealth-inheritance-2026-12-11 對照頁" },
+    { "path": "/services/financial-planning/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/immigration/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/insurance/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/international-trade/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/land-administration/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/next-gen-training/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/overseas-banking/", "until": "2026-12-22", "why": "同上" },
+    { "path": "/services/overseas-funds/", "until": "2026-12-22", "why": "同上" }
+  ]
+}

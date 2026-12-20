@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { pickTitle } from '../../lib/title-holdout';
 import CategoryPage from '../../components/CategoryPage.astro';
 
 const articles = (await getCollection('articles')).filter(
@@ -9,6 +10,7 @@ const articles = (await getCollection('articles')).filter(
 
 <CategoryPage
   title="保險服務"
+  seoTitle={pickTitle('/services/insurance/', '保險規劃：保障、傳承與預留稅源', '保險服務')}
   description="保險不只是保障，也是傳承與節稅的重要工具。"
   articles={articles}
 />

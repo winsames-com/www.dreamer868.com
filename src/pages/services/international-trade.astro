@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { pickTitle } from '../../lib/title-holdout';
 import CategoryPage from '../../components/CategoryPage.astro';
 
 const articles = (await getCollection('articles')).filter(
@@ -9,6 +10,7 @@ const articles = (await getCollection('articles')).filter(
 
 <CategoryPage
   title="國際貿易"
+  seoTitle={pickTitle('/services/international-trade/', '國際貿易財務規劃：海外設廠與公司設立', '國際貿易')}
   description="跨境貿易的財務規劃，海外公司設立與整廠搬遷。"
   articles={articles}
 />

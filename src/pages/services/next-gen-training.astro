@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pickTitle } from '../../lib/title-holdout';
 import PageBanner from '../../components/PageBanner.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 
@@ -39,7 +40,7 @@ const itemListLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} jsonLd={[serviceLd, itemListLd]}>
+<BaseLayout title={pickTitle('/services/next-gen-training/', '二代接班培訓：企業接班規劃與輔導', title)} description={description} jsonLd={[serviceLd, itemListLd]}>
   <PageBanner title={title} />
 
   <section class="category-content">

@@ -21,6 +21,8 @@ interface Article {
 
 interface Props {
   title: string;
+  /** <title> 用（不給就用 title）；頁面上的大標仍是 title */
+  seoTitle?: string;
   description?: string;
   /** 分眾頁開場說明（顯示於免責聲明上方，不進 meta/JSON-LD） */
   intro?: string;
@@ -32,7 +34,7 @@ interface Props {
   servicesLead?: string;
 }
 
-const { title, description, intro, bannerImage, articles, services = [], servicesLead } = Astro.props;
+const { title, seoTitle, description, intro, bannerImage, articles, services = [], servicesLead } = Astro.props;
 const serviceLinks = services
   .map((slug) => serviceCatalog.find((s) => s.slug === slug))
   .filter((s): s is (typeof serviceCatalog)[number] => Boolean(s));
@@ -67,7 +69,7 @@ const itemListLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} jsonLd={[serviceLd, itemListLd]}>
+<BaseLayout title={seoTitle ?? title} description={description} jsonLd={[serviceLd, itemListLd]}>
   <PageBanner title={title} backgroundImage={bannerImage} />
 
   <section class="category-content">
