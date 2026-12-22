@@ -1,0 +1,52 @@
+{
+  "_readme": "相關閱讀的人工指定（2026-12-22）。沒列的文章照舊取同分類前 4 篇；financial-planning 有百餘篇，照舊法每篇都連到同樣 4 篇，所以有曝光的主題在這裡指定。reads：文章 slug → 依序要連的文章 slug；labels：連結文字（不給就用文章標題），標題含人名的文章必須給。寫錯 slug 建置會失敗。",
+  "labels": {
+    "overseas-banking-05": "海外帳戶開戶常見問題",
+    "trust-planning-08": "信託規劃常見問題",
+    "nvidia-board-members-ownership-ties": "輝達董事會成員、持股與彼此淵源",
+    "nvidia-jones-kress-leadership-roles": "輝達董事長與代理執行長怎麼分工",
+    "jensen-huang-nvidia-stock-holdings": "輝達創辦人持股比例、信託與賣股紀錄",
+    "jensen-huang-return-shareholder-paths": "輝達創辦人重返公司要過哪些門檻",
+    "nvidia-leadership-governance-investment-risk": "輝達高層異動後的公司治理與台股風險"
+  },
+  "reads": {
+    "nvidia-board-members-ownership-ties": ["jensen-huang-nvidia-stock-holdings", "nvidia-jones-kress-leadership-roles", "insider-trading-nvidia-director-sales", "appi-news-490", "retirement-us-stock-checkup", "index-etf-allocation-checklist"],
+    "jensen-huang-nvidia-stock-holdings": ["nvidia-board-members-ownership-ties", "insider-trading-nvidia-director-sales", "appi-news-401", "appi-news-490", "retirement-us-stock-checkup", "family-trust-wealth-continuity"],
+    "nvidia-jones-kress-leadership-roles": ["nvidia-board-members-ownership-ties", "nvidia-leadership-governance-investment-risk", "nvidia-stock-decline-market-filing", "appi-news-490", "retirement-us-stock-checkup"],
+    "nvidia-leadership-governance-investment-risk": ["nvidia-jones-kress-leadership-roles", "jensen-huang-return-shareholder-paths", "taiwan-stock-supply-chain-risk", "appi-news-490", "rare-earth-tech-stock-risk"],
+    "nvidia-stock-decline-market-filing": ["full-orders-stock-price-falls", "appi-news-476", "insider-trading-nvidia-director-sales", "appi-news-490", "retirement-portfolio-stress-test"],
+    "jensen-huang-return-shareholder-paths": ["jensen-huang-nvidia-stock-holdings", "nvidia-board-members-ownership-ties", "nvidia-leadership-governance-investment-risk", "appi-news-490"],
+    "insider-trading-nvidia-director-sales": ["jensen-huang-nvidia-stock-holdings", "nvidia-board-members-ownership-ties", "nvidia-stock-decline-market-filing", "appi-news-401"],
+    "appi-news-490": ["index-etf-allocation-checklist", "retirement-us-stock-checkup", "nvidia-board-members-ownership-ties", "rare-earth-tech-stock-risk"],
+    "appi-news-476": ["full-orders-stock-price-falls", "nvidia-stock-decline-market-filing", "taiwan-stock-supply-chain-risk", "global-trade-taiwan-stock-allocation"],
+    "full-orders-stock-price-falls": ["appi-news-476", "nvidia-stock-decline-market-filing", "taiwan-stock-supply-chain-risk", "global-trade-taiwan-stock-allocation"],
+
+    "vietnam-deposit-currency-return-guide": ["vietnam-investment-cashflow-guide", "vietnam-property-cashflow-checks", "overseas-banking-05", "overseas-assets-liquidity-plan", "family-foreign-currency-review"],
+    "vietnam-investment-cashflow-guide": ["vietnam-deposit-currency-return-guide", "vietnam-property-cashflow-checks", "overseas-banking-05", "overseas-assets-liquidity-check"],
+    "vietnam-property-cashflow-checks": ["vietnam-deposit-currency-return-guide", "vietnam-investment-cashflow-guide", "new-zealand-property-retirement-check", "appi-news-491"],
+    "new-zealand-property-retirement-check": ["appi-news-491", "vietnam-property-cashflow-checks", "overseas-assets-retirement-risk-check", "overseas-banking-05"],
+    "appi-news-399": ["overseas-banking-05", "overseas-banking-03", "trust-planning-05", "family-governance-01", "hong-kong-fund-tax-cross-border"],
+    "hong-kong-fund-tax-cross-border": ["overseas-banking-03", "appi-news-399", "overseas-banking-05", "overseas-funds-04"],
+    "overseas-banking-risk-checklist": ["overseas-banking-05", "overseas-banking-03", "overseas-assets-liquidity-check", "overseas-assets-liquidity-plan"],
+    "overseas-assets-liquidity-check": ["overseas-assets-liquidity-plan", "overseas-banking-05", "overseas-banking-risk-checklist", "overseas-assets-retirement-risk-check"],
+    "overseas-assets-liquidity-plan": ["overseas-assets-liquidity-check", "overseas-banking-05", "overseas-banking-03", "usd-concentration-four-checks"],
+    "overseas-assets-retirement-risk-check": ["overseas-assets-liquidity-plan", "overseas-banking-05", "trust-planning-05", "uk-assets-cross-border-tax-planning"],
+    "uk-assets-cross-border-tax-planning": ["trust-planning-05", "overseas-funds-04", "uk-pension-income-family-planning", "overseas-banking-05"],
+
+    "family-trust-wealth-continuity": ["trust-planning-03", "trust-planning-05", "trust-planning-07", "family-trust-three-fatal-gaps", "education-fund-annual-gifting-family-trust"],
+    "family-trust-three-fatal-gaps": ["trust-planning-03", "trust-planning-05", "family-trust-wealth-continuity", "family-governance-04"],
+    "education-fund-annual-gifting-family-trust": ["trust-planning-03", "trust-planning-04", "family-trust-wealth-continuity", "tax-services-02"],
+    "retirement-dollar-bond-risk-check": ["retirement-foreign-bond-risks", "us-corporate-bonds-currency-risk", "foreign-bond-currency-risk-check", "retirement-usd-assets-rate-check"],
+    "retirement-foreign-bond-risks": ["retirement-dollar-bond-risk-check", "asia-foreign-bonds-retirement-risks", "foreign-bond-currency-risk-check", "us-corporate-bonds-currency-risk"],
+    "vacant-land-parking-cash-flow": ["land-administration-04", "land-administration-05", "taichung-property-transfer-tax", "foreclosure-home-bidding-risk-checklist"],
+
+    "personal-story-02": ["personal-story-65", "personal-story-43", "personal-story-10", "personal-story-17", "personal-story-04"],
+    "personal-story-65": ["personal-story-02", "personal-story-43", "personal-story-17", "personal-story-121", "personal-story-04"],
+    "personal-story-43": ["personal-story-65", "personal-story-02", "personal-story-129", "personal-story-04", "personal-story-120"],
+    "personal-story-17": ["personal-story-65", "personal-story-02", "personal-story-14", "personal-story-110"],
+    "personal-story-07": ["personal-story-111", "personal-story-184", "personal-story-43", "personal-story-129"],
+    "personal-story-50": ["personal-story-77", "personal-story-194", "personal-story-43"],
+    "personal-story-77": ["personal-story-50", "personal-story-194", "personal-story-43"],
+    "corporate-story-06": ["corporate-story-60", "corporate-story-50", "corporate-story-69", "corporate-story-48"]
+  }
+}
