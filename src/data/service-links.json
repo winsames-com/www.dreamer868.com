@@ -1,0 +1,33 @@
+{
+  "_readme": "文章正文後面連到對應服務頁的一行字（2026-12-23）。groups：服務頁 slug、前導句、連結文字；articles：文章 slug → groups 的鍵。沒列的文章不顯示。服務頁或文章 slug 寫錯，建置會失敗。加新文章前先查占用：seo-ops node bin/impact.mjs --site dreamer868.com --check。",
+  "groups": {
+    "overseas-banking": {
+      "service": "overseas-banking",
+      "lead": "準備開戶的人，非本地居民要備哪些文件、要不要本人到場，整理在",
+      "label": "海外銀行開戶服務說明"
+    },
+    "trust-planning": {
+      "service": "trust-planning",
+      "lead": "想知道設立信託要花哪些費用、流程怎麼走，看",
+      "label": "信託規劃的流程與費用"
+    }
+  },
+  "articles": {
+    "overseas-banking-01": "overseas-banking",
+    "overseas-banking-02": "overseas-banking",
+    "overseas-banking-04": "overseas-banking",
+    "overseas-banking-06": "overseas-banking",
+    "overseas-banking-risk-checklist": "overseas-banking",
+    "overseas-assets-liquidity-check": "overseas-banking",
+    "overseas-assets-liquidity-plan": "overseas-banking",
+    "trust-planning-01": "trust-planning",
+    "trust-planning-02": "trust-planning",
+    "trust-planning-04": "trust-planning",
+    "trust-planning-06": "trust-planning",
+    "trust-planning-07": "trust-planning",
+    "trust-planning-08": "trust-planning",
+    "family-trust-wealth-continuity": "trust-planning",
+    "family-trust-three-fatal-gaps": "trust-planning",
+    "education-fund-annual-gifting-family-trust": "trust-planning"
+  }
+}

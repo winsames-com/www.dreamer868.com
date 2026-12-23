@@ -2,6 +2,7 @@
 import BaseLayout from './BaseLayout.astro';
 import PageBanner from '../components/PageBanner.astro';
 import { principalAuthor } from '../data/navigation';
+import type { ServiceLink } from '../lib/service-link';
 
 interface FaqItem { q: string; a: string; }
 interface RelatedItem { title: string; slug: string; }
@@ -25,12 +26,13 @@ interface Props {
   caseSource?: string;
   faq?: FaqItem[];
   related?: RelatedItem[];
+  service?: ServiceLink;
   toc?: Heading[];
 }
 
 const {
   title, description, heroImage, heroAlt, credit, category, date, updatedDate,
-  tags, author, authorTitle, authorUrl, slug, caseStory, caseSource, faq, related, toc,
+  tags, author, authorTitle, authorUrl, slug, caseStory, caseSource, faq, related, service, toc,
 } = Astro.props;
 
 const url = `https://www.dreamer868.com/articles/${slug || ''}/`;
@@ -164,6 +166,7 @@ const breadcrumbs = [
 
     <div class="prose">
       <slot />
+      {service && <p>{service.lead}<a href={service.href}>{service.label}</a>。</p>}
     </div>
 
     {faq && faq.length > 0 && (
